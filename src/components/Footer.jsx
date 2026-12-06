@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail, Clock } from 'lucide-react';
+import { MapPin, Mail, Clock } from 'lucide-react';
 import { LANGUAGES } from '../i18n/translations';
+import { WhatsAppIcon, LineIcon } from './FloatingActions';
 
 export default function Footer({ t, lang, setLang }) {
   return (
@@ -72,14 +73,24 @@ export default function Footer({ t, lang, setLang }) {
             </h4>
             <div className="mt-4 space-y-3 text-sm text-[#BEB6AB]">
               <p className="flex items-center gap-2.5">
-                <Phone className="h-4 w-4 shrink-0 text-[#D2A872]" />
-                <a href="tel:+66917373970" className="hover:text-white transition-colors">
+                <LineIcon className="h-4 w-4 shrink-0 text-[#06C755]" />
+                <a
+                  href="https://line.me/ti/p/~@ldceramic"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
                   +66 91-737-3970
                 </a>
               </p>
               <p className="flex items-center gap-2.5">
-                <Phone className="h-4 w-4 shrink-0 text-[#D2A872]" />
-                <a href="tel:+919979541812" className="hover:text-white transition-colors">
+                <WhatsAppIcon className="h-4 w-4 shrink-0 text-[#25D366]" />
+                <a
+                  href="https://wa.me/919979541812"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
                   +91 99795-41812
                 </a>
               </p>
